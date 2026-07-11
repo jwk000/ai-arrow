@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Arrow Pop — 箭头消除</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <h1 class="title">Arrow Pop</h1>
+
+    <div class="game-area">
+      <canvas id="game-canvas" width="600" height="800"></canvas>
+      <div id="hud" class="hud hidden"></div>
+      <button id="btn-reset" class="btn btn-secondary hidden" style="margin-top:12px;">重新开始</button>
+    </div>
+
+    <!-- 过关弹窗 -->
+    <div id="complete" class="overlay hidden">
+      <div class="overlay-box">
+        <h2>过关!</h2>
+        <p id="complete-text" class="complete-text"></p>
+        <button id="btn-next" class="btn btn-primary">下一关</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
